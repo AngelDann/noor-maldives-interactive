@@ -166,7 +166,9 @@ export default function NoorHybridEngine({
     const onResize = () => {
       const w = window.innerWidth;
       const h = window.innerHeight;
+      const portraitBoost = w / h < 0.85 ? 14 : 0;
       camera.aspect = w / h;
+      camera.fov = clamp(stateRef.current.fov + portraitBoost, 48, 102);
       camera.updateProjectionMatrix();
       renderer.setSize(w, h);
 
@@ -335,8 +337,10 @@ export default function NoorHybridEngine({
           mat.map = tex;
           mat.needsUpdate = true;
         }
-        if (Math.abs(camera.fov - st.fov) > 0.01) {
-          camera.fov = st.fov;
+        const portraitBoost = viewW / viewH < 0.85 ? 14 : 0;
+        const desiredFov = clamp(st.fov + portraitBoost, 48, 102);
+        if (Math.abs(camera.fov - desiredFov) > 0.01) {
+          camera.fov = desiredFov;
           camera.updateProjectionMatrix();
         }
         camera.lookAt(sphericalToVector3(st.yaw, st.pitch, 460));

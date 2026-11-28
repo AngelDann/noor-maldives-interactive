@@ -1200,29 +1200,127 @@ body,
   transition: width 0.25s ease;
 }
 
+.hud-mobile-inline-specs {
+  display: none;
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   .hud-topbar {
-    padding: 16px 18px;
+    padding: 14px 16px;
+  }
+  .hud-brand-mark {
+    font-size: 13px;
+    letter-spacing: 0.34em;
   }
   .hud-brand-sub,
   .hud-brand-divider {
     display: none;
   }
+  .glass-pill {
+    height: 31px;
+    padding: 0 11px;
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    gap: 6px;
+  }
   .hud-card-wrapper {
-    left: 16px;
-    right: 16px;
-    bottom: 78px;
+    left: 12px;
+    right: 12px;
+    bottom: 50px;
+    gap: 8px;
   }
   .hud-card {
     width: 100%;
-    padding: 18px;
+    padding: 12px 14px 12px;
+    border-radius: 16px;
+    background: rgba(14, 16, 21, 0.56);
+  }
+  .hud-card-header {
+    margin-bottom: 2px;
+  }
+  .hud-card-eyebrow {
+    font-size: 8.5px;
+    letter-spacing: 0.15em;
+  }
+  .hud-card-collapse {
+    width: 22px;
+    height: 22px;
+  }
+  .hud-title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
   }
   .hud-card-title {
-    font-size: 30px;
+    font-size: 22px;
+    margin-bottom: 0;
+  }
+  .hud-mobile-inline-specs {
+    display: block;
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .hud-specs {
+    display: none;
+  }
+  .hud-card-actions {
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 8px;
+  }
+  .hud-btn-primary {
+    flex: 1;
+    height: 34px;
+    padding: 0 13px;
+    border-radius: 10px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+  .hud-btn-secondary {
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 10px;
+    font-size: 10px;
+    justify-content: center;
+  }
+  .hud-btn-secondary.is-compact-mobile-back {
+    width: 38px;
+    flex: 0 0 38px;
+    padding: 0;
+  }
+  .hud-btn-secondary.is-compact-mobile-back .hud-back-label {
+    display: none;
+  }
+  .desktop-only-fab {
+    display: none;
+  }
+  .quick-back-fab.is-inline {
+    width: 34px;
+    height: 34px;
+  }
+  .hud-expand-pill {
+    height: 34px;
+    font-size: 10.5px;
   }
   .hud-journey-rail {
-    bottom: 20px;
+    bottom: 14px;
+  }
+  .journey-dots {
+    padding: 6px 11px;
+    gap: 6px;
+  }
+  .journey-dot {
+    height: 5px;
+    width: 18px;
+  }
+  .journey-dot.is-active {
+    width: 32px;
   }
   .journey-hint {
     display: none;
