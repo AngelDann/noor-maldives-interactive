@@ -1,0 +1,5 @@
+node_modules/
+dist/
+google-flow-kit/raw-videos/
+.DS_Store
+*.log
